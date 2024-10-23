@@ -37,9 +37,9 @@ import requests
 import base64
 
 # Define Jira credentials and base URL
-JIRA_BASE_URL = 'https://sachintestbusiness.atlassian.net'  # Your Jira base URL
-JIRA_EMAIL = 'sachin@sachintestbusiness.com'  # Your Jira email
-JIRA_API_TOKEN = 'ATATT3xFfGF0s_trHnb_bHWNE0ODAMBaOCBuUbJtUuusoU7LeaU82cOZa9hZ_jme4cb5KkH-GtMpS-NSb0GDusa6ri1E8Qa3l4pKI0poqK4PGCb80T8Rm_iG15PcpsqjRYts5UI7bOJB8vCieJsOqXc9a9M-9OCMcMTKdjGhFaXsxXUOcn76TqE=23E16794'  # Replace with your actual Jira API token
+JIRA_BASE_URL = ''  # Your Jira base URL
+JIRA_EMAIL = ''  # Your Jira email
+JIRA_API_TOKEN = ''  # Replace with your actual Jira API token
 
 # Function to get users from the CSV file
 def get_google_users_from_csv(csv_file_path):
