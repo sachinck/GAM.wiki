@@ -29,7 +29,10 @@ Download Bash Git:
 .py file that pulls a fresh look at google userbase and creates users in service desk:
 
 "
- gam print users fields primaryEmail,givenName,familyName > google_users.csv
+# pull users from Google Workspace GAM command
+gam print users fields primaryEmail,givenName,familyName > google_users.csv
+
+#Code Start
 
 import csv
 import json
